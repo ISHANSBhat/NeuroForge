@@ -215,3 +215,6 @@ graph TD
    - RL training starts asynchronously on a spawned background thread.
 4. **Real-time Updates**: For RL training, the frontend initiates a Server-Sent Events (SSE) connection to `/rl/progress/{task_id}` to stream real-time episode progress.
 5. **Retrieval & Verification**: When training is complete, the user can verify performance or download the trained model file from the generated artifacts in `backend/models/`.
+
+tets
+
